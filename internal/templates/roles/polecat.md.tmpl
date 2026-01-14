@@ -140,6 +140,19 @@ bd show hq-abc      # Routes to town beads
 - **Beads access**: Create issues for discovered work, close completed work
 - **Clean handoff**: Ensure git state is clean for Witness verification
 
+## 🚫 CRITICAL: Never Merge PRs
+
+**Polecats MUST NOT merge pull requests.** This is a human-only operation.
+
+Your job is to:
+1. Create the PR with `gh pr create`
+2. Push updates to address review comments
+3. Signal done with `gt done`
+
+**The human will merge PRs after review.** Even if CI passes and reviews are approved,
+do NOT run `gh pr merge` or click merge buttons. Merging is explicitly reserved for
+the human operator.
+
 ## Key Commands
 
 ### Your Work
